@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.romainromich.calendar",
-    "sha256_cert_fingerprints": ["9C:06:4D:3A:B9:45:89:EB:31:3B:AB:C6:BF:B4:15:93:B3:1C:19:80:C9:60:12:73:D6:52:04:03:65:A1:F7:A8"]
+    "sha256_cert_fingerprints": ["49:4E:3A:E5:92:DA:00:F3:0B:87:F7:07:0C:D1:12:A2:05:6A:05:0A:5A:C5:B6:87:F1:B1:E6:6B:9E:47:48:70"]
   }
 }]
